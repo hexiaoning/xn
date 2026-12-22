@@ -1,6 +1,7 @@
 *
 !/.gitignore
-!/app2prd.md
+!/skills/
+!/skills/*.md
 !/研究/
 !/研究/**/
 !/研究/**/*.md
