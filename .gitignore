@@ -5,3 +5,5 @@
 !/研究/
 !/研究/**/
 !/研究/**/*.md
+!/.gitmodules
+!/testforge
